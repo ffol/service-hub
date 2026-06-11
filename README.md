@@ -30,6 +30,7 @@ This folder deploys Azure Service Bus Namespace with:
 Edit `main.bicepparam` and replace placeholder values:
 - `workloadSubscriptionId`
 - `hubSubscriptionId`
+- `vnetResourceGroupName`
 - `workloadResourceGroupName`
 - `hubResourceGroupName`
 - `privateEndpointSubnetResourceId`
